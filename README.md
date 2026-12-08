@@ -79,6 +79,7 @@
 - [Skimlinks](https://www.skimlinks.com/) - An affiliate marketing tool for travel bloggers.
 - [Ezoic](https://www.ezoic.com/) - An AI-driven platform for optimizing ad revenue.
 - [Teachable](https://teachable.com/) - Create and sell online courses based on your travel expertise.
+- [IMBA Wallet Affiliate Program](https://cpa.imbawallet.com/) - Direct travel eSIM and virtual card affiliate program offering 40% lifetime revenue share with S2S postbacks and USDT payouts.
 
 ## Travel Blogging Resources
 
