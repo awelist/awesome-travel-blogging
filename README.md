@@ -68,6 +68,7 @@
 
 - [Buffer](https://buffer.com/) - A social media scheduling tool for managing your travel blog’s presence.
 - [Hootsuite](https://hootsuite.com/) - A social media management platform for scheduling and analytics.
+- [Sofia](https://www.sofia-post.com/en) - Draft social captions from trip photos sent via WhatsApp and schedule posts for connected accounts.
 - [Tailwind](https://www.tailwindapp.com/) - A tool for Pinterest and Instagram marketing, perfect for travel bloggers.
 - [Later](https://later.com/) - A visual Instagram planner and scheduling tool.
 - [Planoly](https://www.planoly.com/) - An Instagram planner and scheduler with drag-and-drop functionality.
